@@ -139,7 +139,7 @@ TxAthensLayoutView >> ensurePointWithinLayout: aLayoutPoint [
 		y := y - (layout height - h) ]
 ]
 
-{ #category : 'private ' }
+{ #category : 'private' }
 TxAthensLayoutView >> extendLayoutDown: delta [
 
 	| y heightExtended |
@@ -284,7 +284,7 @@ TxAthensLayoutView >> offset [
 	^ offset
 ]
 
-{ #category : 'private ' }
+{ #category : 'private' }
 TxAthensLayoutView >> privSetVerticalOffset: y [
 
 	offset := offset x @ y
